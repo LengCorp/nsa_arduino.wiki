@@ -36,7 +36,8 @@ void setup()
 
 void loop()
 {
-  // sends every temp between 30 and 59, using the ID 130, and waits 2 seconds in between 
+  // sends every temp between 30 and 59, using the ID 130, 
+  // and waits 2 seconds in between 
   for(int i = 30; i < 60; i++){ 
     oregon_send433(i, 130); 
     delay(2000);
