@@ -9,12 +9,14 @@ oregon.ini is a modified version of the following:
 ##API
 oregon.ini contains two function that will suffice to send temperatures to the tellstick:
 
-    void oregon_init(int pin)
+```C
+void oregon_init(int pin)
+```
 
-which initializes the pinnumber to be used as data pin for oregon.
+which initializes the pinnumber `pin` to be used as data pin for oregon.
 
 And:
-
-    void oregon_send433(float temperature, byte ID)
-
+```C
+void oregon_send433(float temperature, byte ID)
+```
 which sends the temperature `temperature`, using the unit identity `ID`, which will be grabbed by the tellstick
