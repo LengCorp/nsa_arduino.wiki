@@ -21,7 +21,7 @@ The project contains 3 arduino (.ino) files:
 * [alarm.ino](https://github.com/LengCorp/nsa_arduino/wiki/alarm.ino) - The logic for the magnet sensor. 
 
 ##Basic concept
-This project is supposed to work as an wirelesss alarm unit that, every 4 seconds, sends an oregon message that represents the state of the alarm. 
+This project is supposed to work as an wirelesss alarm unit that, every 4 seconds, sends an [oregon](https://github.com/LengCorp/nsa_arduino/wiki/oregon.ini) message that represents the state of the alarm. 
 
 ###There are two states:
 * 90 degrees - Meaning the alarm is untriggered and fine.
