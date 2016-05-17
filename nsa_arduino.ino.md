@@ -1,5 +1,3 @@
-#nsa_arduino.ino
-
 ##Introduction
 This is the main file of the project only containing `void setup()` and `void loop()` from the arduino api.
 
