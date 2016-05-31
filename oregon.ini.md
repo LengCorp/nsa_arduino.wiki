@@ -1,6 +1,6 @@
 # oregon.ino
 
-##Introduction
+## Introduction
 
 oregon.ini is a modified version of the following:
 
@@ -8,7 +8,7 @@ oregon.ini is a modified version of the following:
 
 Which is a module used to send temperatures using the oregon protocol.
 
-##API
+## API
 oregon.ini contains two function that will suffice to send temperatures to the tellstick:
 
 ```C
