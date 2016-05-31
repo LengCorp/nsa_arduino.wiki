@@ -7,7 +7,7 @@ This is the main file of the project only containing `void setup()` and `void lo
 
 ### Setup
 The setup function intitializes the [oregon module](https://github.com/LengCorp/nsa_arduino/wiki/oregon.ini), 
-and the alarm module.
+and the [alarm module](https://github.com/LengCorp/nsa_arduino/wiki/alarm.ino).
 
 Currently, the code looks as follows:
 
