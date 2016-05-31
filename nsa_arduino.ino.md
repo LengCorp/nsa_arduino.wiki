@@ -1,9 +1,9 @@
-##Introduction
+## Introduction
 This is the main file of the project only containing `void setup()` and `void loop()` from the arduino api.
 
-##What happens here
+## What happens here
 
-###Setup
+### Setup
 The setup function intitializes the [oregon module](https://github.com/LengCorp/nsa_arduino/wiki/oregon.ini), 
 and the alarm module.
 
@@ -22,7 +22,7 @@ void setup()
 }
 ```
 
-###The loop
+### The loop
 The arduino unit is supposed to, every 4 seconds, check if the sensor module has been triggered, and if has not it will transmit the temperature 90 degrees through the oregon, and if it has been triggered it will send -27 degrees.
 
 Like so:
