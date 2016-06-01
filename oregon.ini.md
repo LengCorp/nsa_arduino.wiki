@@ -23,7 +23,7 @@ void oregon_send433(float temperature, byte ID)
 ```
 which sends the temperature `temperature`, using the unit identity `ID`, which will be grabbed by the tellstick
 
-##Usage
+## Usage
 Basic usage is initialize the pin using `void oregon_init(int pin)` in `void setup()`, and send oregon messages using `void oregon_send433(float temperature, byte ID)`
 
 Example:
